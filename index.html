@@ -536,7 +536,7 @@ img{max-width:100%}
 /* =====================================================================
    SEMUA ISI WEB ADA DI SINI (diedit oleh developer).
    Rate card TIDAK diedit di sini, tapi lewat Google Sheet milik Vanya
-   (lihat SITE.rateCard.sheetCsvUrl & README.md).
+   (lihat SITE.rateCard.Url & README.md).
    ===================================================================== */
 const SITE = {
   name: "Vanya Hasya",
@@ -635,10 +635,10 @@ const SITE = {
   },
 
   /* ===== RATE CARD =====
-     sheetCsvUrl: link CSV dari Google Sheet Vanya (File > Share > Publish to web > CSV).
+     Url: link CSV dari Google Sheet Vanya (File > Share > Publish to web > CSV).
      Kalau kosong / Google Sheet gagal dimuat, web pakai "fallback" di bawah. */
   rateCard: {
-    sheetCsvUrl: "",
+    sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ4NqYD6m4JiLDK0cG7T7nEjT9Q7PalWQVtOTF-7eOcTm6-DWO87Jsvo9vBX320rsAiW_az78kmxO7c/pub?gid=1434183573&single=true&output=csv",
     fallback: [
       { kategori: "Tiktok", paket: "Feed Post", harga: "1200000", detail: "Foto feed Instagram + caption." },
       { kategori: "Tiktok", paket: "Carousel", harga: "1000000", detail: "Beberapa slide foto dalam satu post." },
